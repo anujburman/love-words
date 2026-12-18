@@ -1,0 +1,593 @@
+[
+ {
+  "lang": "English",
+  "text": "I Love You Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Hindi",
+  "text": "मैं तुमसे प्यार करता हूँ Anjali",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Bengali",
+  "text": "আমি তোমাকে ভালোবাসি Anjali",
+  "font": "bengali"
+ },
+ {
+  "lang": "French",
+  "text": "Je t'aime Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Spanish",
+  "text": "Te amo Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Portuguese",
+  "text": "Eu te amo Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Italian",
+  "text": "Ti amo Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "German",
+  "text": "Ich liebe dich Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Japanese",
+  "text": "愛してる Anjali",
+  "font": "jp"
+ },
+ {
+  "lang": "Korean",
+  "text": "사랑해 Anjali",
+  "font": "kr"
+ },
+ {
+  "lang": "Chinese (Simplified)",
+  "text": "我爱你 Anjali",
+  "font": "sc"
+ },
+ {
+  "lang": "Arabic",
+  "text": "أحبك Anjali",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Russian",
+  "text": "Я тебя люблю Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Turkish",
+  "text": "Seni seviyorum Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Thai",
+  "text": "ฉันรักคุณ Anjali",
+  "font": "thai"
+ },
+ {
+  "lang": "Greek",
+  "text": "Σ' αγαπώ Anjali",
+  "font": "greek"
+ },
+ {
+  "lang": "Dutch",
+  "text": "Ik hou van jou Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Indonesian",
+  "text": "Aku cinta kamu Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Chinese (Traditional)",
+  "text": "我愛你 Anjali",
+  "font": "tc"
+ },
+ {
+  "lang": "Marathi",
+  "text": "मी तुझ्यावर प्रेम करतो Anjali",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Nepali",
+  "text": "म तिमीलाई माया गर्छु Anjali",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Tamil",
+  "text": "நான் உன்னை காதலிக்கிறேன் Anjali",
+  "font": "tamil"
+ },
+ {
+  "lang": "Telugu",
+  "text": "నేను నిన్ను ప్రేమిస్తున్నాను Anjali",
+  "font": "telugu"
+ },
+ {
+  "lang": "Gujarati",
+  "text": "હું તને પ્રેમ કરું છું Anjali",
+  "font": "gujarati"
+ },
+ {
+  "lang": "Kannada",
+  "text": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ Anjali",
+  "font": "kannada"
+ },
+ {
+  "lang": "Malayalam",
+  "text": "ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു Anjali",
+  "font": "malayalam"
+ },
+ {
+  "lang": "Punjabi",
+  "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ Anjali",
+  "font": "gurmukhi"
+ },
+ {
+  "lang": "Odia",
+  "text": "ମୁଁ ତୁମକୁ ଭଲ ପାଏ Anjali",
+  "font": "oriya"
+ },
+ {
+  "lang": "Urdu",
+  "text": "میں تم سے محبت کرتا ہوں Anjali",
+  "font": "urdu",
+  "rtl": true
+ },
+ {
+  "lang": "Persian",
+  "text": "دوستت دارم Anjali",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Hebrew",
+  "text": "אני אוהב אותך Anjali",
+  "font": "hebrew",
+  "rtl": true
+ },
+ {
+  "lang": "Sinhala",
+  "text": "මම ඔයාට ආදරෙයි Anjali",
+  "font": "sinhala"
+ },
+ {
+  "lang": "Khmer",
+  "text": "ខ្ញុំស្រលាញ់អ្នក Anjali",
+  "font": "khmer"
+ },
+ {
+  "lang": "Armenian",
+  "text": "Ես քեզ սիրում եմ Anjali",
+  "font": "armenian"
+ },
+ {
+  "lang": "Georgian",
+  "text": "მიყვარხარ Anjali",
+  "font": "georgian"
+ },
+ {
+  "lang": "Amharic",
+  "text": "እወድሃለሁ Anjali",
+  "font": "ethiopic"
+ },
+ {
+  "lang": "Ukrainian",
+  "text": "Я тебе кохаю Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Kazakh",
+  "text": "Мен сені сүйемін Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Mongolian",
+  "text": "Би чамд хайртай Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Vietnamese",
+  "text": "Anh yêu em Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Filipino",
+  "text": "Mahal kita Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Malay",
+  "text": "Saya cintakan awak Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Swahili",
+  "text": "Nakupenda Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Zulu",
+  "text": "Ngiyakuthanda Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Polish",
+  "text": "Kocham cię Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Czech",
+  "text": "Miluji tě Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Hungarian",
+  "text": "Szeretlek Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Romanian",
+  "text": "Te iubesc Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Swedish",
+  "text": "Jag älskar dig Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Norwegian",
+  "text": "Jeg elsker deg Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Danish",
+  "text": "Jeg elsker dig Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Finnish",
+  "text": "Minä rakastan sinua Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Icelandic",
+  "text": "Ég elska þig Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Irish",
+  "text": "Tá grá agam duit Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Welsh",
+  "text": "Rwy'n dy garu di Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Catalan",
+  "text": "T'estimo Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Hawaiian",
+  "text": "Aloha au iā ʻoe Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Māori",
+  "text": "Kei te aroha au ki a koe Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Esperanto",
+  "text": "Mi amas vin Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Sanskrit",
+  "text": "अहं त्वयि स्निह्यामि Anjali",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Assamese",
+  "text": "মই তোমাক ভাল পাওঁ Anjali",
+  "font": "bengali"
+ },
+ {
+  "lang": "Korean (formal)",
+  "text": "사랑합니다 Anjali",
+  "font": "kr"
+ },
+ {
+  "lang": "Lao",
+  "text": "ຂ້ອຍຮັກເຈົ້າ Anjali",
+  "font": "lao"
+ },
+ {
+  "lang": "Burmese",
+  "text": "ချစ်တယ် Anjali",
+  "font": "myanmar"
+ },
+ {
+  "lang": "Pashto",
+  "text": "زه تا سره مینه لرم Anjali",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Yiddish",
+  "text": "איך האָב דיך ליב Anjali",
+  "font": "hebrew",
+  "rtl": true
+ },
+ {
+  "lang": "Afrikaans",
+  "text": "Ek het jou lief Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Albanian",
+  "text": "Të dua Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Basque",
+  "text": "Maite zaitut Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Belarusian",
+  "text": "Я цябе кахаю Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Bulgarian",
+  "text": "Обичам те Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Croatian",
+  "text": "Volim te Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Serbian",
+  "text": "Волим те Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Macedonian",
+  "text": "Те сакам Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Slovak",
+  "text": "Ľúbim ťa Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Slovenian",
+  "text": "Ljubim te Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Estonian",
+  "text": "Ma armastan sind Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Latvian",
+  "text": "Es tevi mīlu Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Lithuanian",
+  "text": "Aš tave myliu Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Galician",
+  "text": "Quérote Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Luxembourgish",
+  "text": "Ech hunn dech gär Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Maltese",
+  "text": "Inħobbok Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Scottish Gaelic",
+  "text": "Tha gaol agam ort Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Faroese",
+  "text": "Eg elski teg Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Breton",
+  "text": "Da garout a ran Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Occitan",
+  "text": "T'aimi Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Corsican",
+  "text": "Ti tengu caru Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "West Frisian",
+  "text": "Ik hâld fan dy Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Yoruba",
+  "text": "Mo nifẹ rẹ Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Igbo",
+  "text": "A hụrụ m gị n'anya Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Hausa",
+  "text": "Ina son ka Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Somali",
+  "text": "Waan ku jeclahay Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Xhosa",
+  "text": "Ndiyakuthanda Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Malagasy",
+  "text": "Tiako ianao Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Kinyarwanda",
+  "text": "Ndagukunda Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Tswana",
+  "text": "Ke a go rata Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Shona",
+  "text": "Ndinokuda Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Chichewa",
+  "text": "Ndimakukonda Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Lingala",
+  "text": "Nalingi yo Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Wolof",
+  "text": "Dama la nob Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Oromo",
+  "text": "Sin jaalladha Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Azerbaijani",
+  "text": "Səni sevirəm Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Uzbek",
+  "text": "Men seni sevaman Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Turkmen",
+  "text": "Men seni söýýärin Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Kyrgyz",
+  "text": "Мен сени сүйөм Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Tatar",
+  "text": "Мин сине яратам Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Tajik",
+  "text": "Ман туро дӯст медорам Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Kurdish (Kurmanji)",
+  "text": "Ez ji te hez dikim Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Javanese",
+  "text": "Aku tresna marang kowe Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Sundanese",
+  "text": "Abdi bogoh ka anjeun Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Cebuano",
+  "text": "Gihigugma tika Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Samoan",
+  "text": "Ou te alofa ia te oe Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Tongan",
+  "text": "ʻOku ou ʻofa atu Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Fijian",
+  "text": "Au domoni iko Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Haitian Creole",
+  "text": "Mwen renmen ou Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Quechua",
+  "text": "Munakuyki Anjali",
+  "font": "latin"
+ },
+ {
+  "lang": "Guarani",
+  "text": "Rohayhu Anjali",
+  "font": "latin"
+ }
+]
